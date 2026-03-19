@@ -231,5 +231,8 @@ export default defineConfig((ctx) => {
        */
       extraScripts: [],
     },
+    bin: {
+      linuxAndroidStudio:'/home/gerard.calvo.7e8/Escriptori/DADES/GerardCalvo/android-studio/bin/studio.sh',
+    },
   };
 });
